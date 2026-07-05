@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# Virtual Environment
+.venv/
+
+# Environment Variables
+.env
+
+# Pytest
+.pytest_cache/
+
+# Uploaded temporary files
+uploaded_energy_report.xlsx
+uploaded_document.pdf
+
+# IDE
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
